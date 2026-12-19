@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pixelar Lan House</title>
+<meta name="claude:search" content="Site de uma lan house chamada Pixelar, em página única, com apresentação, serviços, tabela de preços, horários, campeonatos semanais e contato. Visual gamer escuro com azul e ciano neon. Também conhecido como site de lan house, página de cyber café ou landing page de jogos.">
+<style>
+:root{--bg:#0a0e1f;--card:#121a35;--text:#e8edff;--muted:#9aa7d1;--blue:#3b5bfd;--cyan:#22e3ff;--violet:#8b5cf6;--line:#243061;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;letter-spacing:.5px}
+.px{display:grid;grid-template-columns:repeat(3,7px);gap:2px}
+.px i{width:7px;height:7px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:block}
+.px i:nth-child(2){opacity:.7}.px i:nth-child(5){opacity:.5}.px i:nth-child(6){opacity:.3}.px i:nth-child(8){opacity:.4}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.9rem}
+nav a:hover{color:var(--cyan)}
+main{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{padding:64px 0 48px;text-align:center}
+.hero h1{font-size:clamp(2.4rem,9vw,4.2rem);margin:0 0 12px;line-height:1.05;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:520px;margin:0 auto 28px}
+.btn{display:inline-block;padding:14px 28px;border-radius:6px;background:linear-gradient(90deg,var(--blue),var(--cyan));color:#04101f;font-weight:700;text-decoration:none;box-shadow:0 0 24px rgba(34,227,255,.35)}
+section{padding:36px 0}
+h2{font-size:1.5rem;margin:0 0 18px;color:var(--cyan)}
+h2::before{content:"▪ ";color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.price{font-size:1.8rem;font-weight:700;color:var(--cyan)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.event{background:linear-gradient(135deg,rgba(59,91,253,.25),rgba(139,92,246,.25));border:1px solid var(--blue);border-radius:8px;padding:24px;text-align:center}
+.event h3{margin:0 0 8px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);padding:32px 20px;border-top:1px solid var(--line);margin-top:24px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo mono"><span class="px"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Pixelar</div>
+  <nav><a href="#servicos">Serviços</a><a href="#precos">Preços</a><a href="#contato">Contato</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <h1 class="mono">Entre no jogo.</h1>
+    <p>Computadores potentes, internet rápida e um ambiente feito pra você jogar, estudar e se divertir com a galera.</p>
+    <a class="btn" href="#contato">Venha jogar</a>
+  </div>
+
+  <section id="servicos">
+    <h2 class="mono">O que a gente oferece</h2>
+    <div class="grid">
+      <div class="card"><h3>PCs gamer</h3><p>Monitores de alta taxa de atualização e periféricos de qualidade.</p></div>
+      <div class="card"><h3>Internet veloz</h3><p>Conexão estável pra jogar online sem lag.</p></div>
+      <div class="card"><h3>Impressão e xerox</h3><p>Impressão, digitalização e cópias na hora.</p></div>
+      <div class="card"><h3>Serviços online</h3><p>Currículo, boletos, cadastros e consultas com ajuda no balcão.</p></div>
+      <div class="card"><h3>Lanchonete</h3><p>Salgados, lanches e bebidas geladas pra recarregar a energia.</p></div>
+    </div>
+  </section>
+
+  <section id="precos">
+    <h2 class="mono">Preços</h2>
+    <div class="grid">
+      <div class="card"><p>30 minutos</p><div class="price mono">R$ 3</div></div>
+      <div class="card"><p>1 hora</p><div class="price mono">R$ 5</div></div>
+      <div class="card"><p>Pacote 5 horas</p><div class="price mono">R$ 20</div></div>
+      <div class="card"><p>Pacote 10 horas</p><div class="price mono">R$ 35</div></div>
+    </div>
+    <p style="color:var(--muted);font-size:.85rem">Valores de exemplo para o teste. Impressão preto e branco: R$ 1 por folha.</p>
+  </section>
+
+  <section>
+    <div class="event">
+      <h3 class="mono">Campeonato toda sexta</h3>
+      <p style="margin:0;color:var(--muted)">Às 19h, torneio com premiação. Monte seu time e venha competir.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="mono">Horário de funcionamento</h2>
+    <ul class="hours">
+      <li><span>Segunda a sexta</span><span class="mono">9h às 22h</span></li>
+      <li><span>Sábado</span><span class="mono">9h à meia-noite</span></li>
+      <li><span>Domingo</span><span class="mono">14h às 22h</span></li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2 class="mono">Contato</h2>
+    <div class="grid">
+      <div class="card"><h3>WhatsApp</h3><p>(00) 00000-0000</p></div>
+      <div class="card"><h3>Instagram</h3><p>@pixelarlanhouse</p></div>
+      <div class="card"><h3>Endereço</h3><p>Rua Exemplo, 123, Centro</p></div>
+    </div>
+  </section>
+</main>
+<footer class="mono">© Pixelar Lan House. Site criado pela Pixelar.</footer>
+</body>
+</html>
